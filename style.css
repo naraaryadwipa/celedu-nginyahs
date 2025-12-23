@@ -1,0 +1,13 @@
+/* Dark mode styling */
+.dark-mode {
+  background-color: #1a202c; /* Tailwind gray-900 */
+  color: #f7fafc;           /* Tailwind gray-100 */
+}
+
+.dark-mode nav {
+  background-color: #2d3748; /* Tailwind gray-800 */
+}
+
+.dark-mode footer {
+  background-color: #2d3748; /* Tailwind gray-800 */
+}
